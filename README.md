@@ -6,6 +6,10 @@
 
 # Yandex Music Downloader
 
+## Скачать готовый EXE
+
+[Скачать YandexMusicDownloader.exe](https://github.com/l100101/yamusic_download/releases/download/v1.0.0-gui/YandexMusicDownloader.exe)
+
 Загрузчик треков Яндекс Музыки с графическим интерфейсом на Tkinter. Программа
 скачивает понравившиеся треки или трек-лист по точному названию плейлиста,
 сохраняет их по исполнителям и альбомам и добавляет в MP3 название, исполнителя,
