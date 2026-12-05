@@ -6,7 +6,7 @@
 3. запустить питон скрипт (script.py likes --token y0_xxx...). ИЛИ .exe файл  
 
 >[!info] 
-```> нашёл ещё один репозиторий с похожим функционалом github.com/llistochek/yandex-music-downloader```
+```нашёл ещё один репозиторий с похожим функционалом github.com/llistochek/yandex-music-downloader ```
 
 # Yandex Music Downloader
 
