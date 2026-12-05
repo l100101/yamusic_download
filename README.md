@@ -5,8 +5,9 @@
 2. скопировать токен https://music.yandex.ru/#access_token=TOKEN
 3. запустить питон скрипт (script.py likes --token y0_xxx...). ИЛИ .exe файл  
 
->[!info]
-``` нашёл ещё один репозиторий с похожим функционалом github.com/llistochek/yandex-music-downloader```
+>[!info] 
+```> нашёл ещё один репозиторий с похожим функционалом github.com/llistochek/yandex-music-downloader```
+
 # Yandex Music Downloader
 
 ## Скачать готовый EXE
